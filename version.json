@@ -1,8 +1,8 @@
 {
   "versionCode": 4,
-  "versionName": "LUMI_v3_s2_031226",
-  "changelog": "- Phát hành chính thức LUMI (03/12/2026)\n- Giao diện tối OLED & Liquid Glass, tối ưu cả màn hình dọc và xoay ngang\n- Hỗ trợ dịch phụ đề và lồng tiếng Việt AI ngoại tuyến\n- Tích hợp tự động thông báo và cập nhật phiên bản mới ngay trong ứng dụng",
-  "apkUrl": "https://github.com/Penguinz29/LUMI/releases/download/LUMI_v3_s2_031226/LUMI_v3_s2_031226.apk",
-  "sha256": "7194f4adf56fae9e33fa2ae675888091d88504d7f4de7b47500c38194909de94",
+  "versionName": "LUMI_v3_s3_041226",
+  "changelog": "-Cải thiện hiệu năng và độ ổn định",
+  "apkUrl": "https://github.com/Penguinz29/LUMI/releases/download/LUMI_v3_s3_041226/LUMI_v3_s3_041226.apk",
+  "sha256": "e15660c3fcaa8c8b0d0afd3fe6dd804a1d476d60192110531d9808ac90e4d0a8",
   "forceUpdate": false
 }
