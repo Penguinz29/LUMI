@@ -1,8 +1,8 @@
-﻿{
-  "versionCode": 1,
-  "versionName": "1.0.0",
-  "changelog": "- Phiên bản phát hành đầu tiên của LUMI",
-  "apkUrl": "https://github.com/Penguinz29/LUMI/releases/download/v1.0.0/LUMI-v1.0.0.apk",
-  "sha256": "",
+{
+  "versionCode": 3,
+  "versionName": "LUMI_v3_s2_031226",
+  "changelog": "- Phát hành chính thức LUMI (03/12/2026)\n- Giao diện tối OLED & Liquid Glass, tối ưu cả màn hình dọc và xoay ngang\n- Hỗ trợ dịch phụ đề và lồng tiếng Việt AI ngoại tuyến\n- Tích hợp tự động thông báo và cập nhật phiên bản mới ngay trong ứng dụng",
+  "apkUrl": "https://github.com/Penguinz29/LUMI/releases/download/LUMI_v3_s2_031226/LUMI_v3_s2_031226.apk",
+  "sha256": "7194f4adf56fae9e33fa2ae675888091d88504d7f4de7b47500c38194909de94",
   "forceUpdate": false
 }
