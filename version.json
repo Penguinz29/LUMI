@@ -1,8 +1,8 @@
 {
   "versionCode": 5,
-  "versionName": "LUMI_v3_s3_041226",
+  "versionName": "LUMI_v3_s4_041226",
   "changelog": "- Tối ưu hiệu năng, ram và độ ổn định",
   "apkUrl": "https://github.com/Penguinz29/LUMI/releases/download/LUMI_v3_s3_041226/LUMI_v3_s3_041226.apk",
   "sha256": "f7d301d36e0652b7abda39c08916075d48b0b79a1b63815013c61761cd3c46aa",
-  "forceUpdate": true
+  "forceUpdate": false
 }
