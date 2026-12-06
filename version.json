@@ -1,8 +1,8 @@
 {
-  "versionCode": 7,
-  "versionName": "LUMI_v3_s7_051226",
-  "changelog": "- Fix: videostream",
-  "apkUrl": "https://github.com/Penguinz29/LUMI/releases/download/LUMI_v3_s7_051226/LUMI_v3_s7_051226.apk",
-  "sha256": "09fe37256fedc1b9163bfab03668bf417b32db4c2db1819394ba7989a4e6fc12",
+  "versionCode": 8,
+  "versionName": "LUMI_v3_s8_061226",
+  "changelog": "- Tối ưu hiệu năng",
+  "apkUrl": "https://github.com/Penguinz29/LUMI/releases/download/LUMI_v3_s8_061226/LUMI_v3_s8_061226.apk",
+  "sha256": "5589ffd66f99c5b57aa50c2b76a35973372c484c2a901581e771a486b4663797",
   "forceUpdate": false
 }
