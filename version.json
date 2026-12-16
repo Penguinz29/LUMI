@@ -1,8 +1,8 @@
 {
-  "versionCode": 9,
-  "versionName": "LUMI_v3_s9_171226",
+  "versionCode": 10,
+  "versionName": "LUMI_v3_s10_171226",
   "changelog": "- Tối ưu hiệu năng",
-  "apkUrl": "https://github.com/Penguinz29/LUMI/releases/download/LUMI_v3_s9_171226/LUMI_v3_s9_171226.apk",
-  "sha256": "c145cbc67e66790bbd12f3d5538bee9ea94f755b76306c6cc91039bb78dba49c",
+  "apkUrl": "https://github.com/Penguinz29/LUMI/releases/download/LUMI_v3_s10_171226/LUMI_v3_s10_171226.apk",
+  "sha256": "96e10fa01967eb9924cc06252645189ddf02faf697e2590788f30a3bd875b146",
   "forceUpdate": false
 }
