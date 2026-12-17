@@ -1,8 +1,8 @@
 {
-  "versionCode": 10,
-  "versionName": "LUMI_v3_s10_171226",
-  "changelog": "- Tối ưu hiệu năng",
-  "apkUrl": "https://github.com/Penguinz29/LUMI/releases/download/LUMI_v3_s10_171226/LUMI_v3_s10_171226.apk",
-  "sha256": "96e10fa01967eb9924cc06252645189ddf02faf697e2590788f30a3bd875b146",
+  "versionCode": 11,
+  "versionName": "LUMI_v3_s1.1_171226",
+  "changelog": "- Update: haptic vibration",
+  "apkUrl": "https://github.com/Penguinz29/LUMI/releases/download/LUMI_v3_s1.1_171226/LUMI_v3_s1.1_171226.apk",
+  "sha256": "73cccbb4c6b62e7da8bb19c9f6787900c9fa5796fe189ca2a0875e46159bde67",
   "forceUpdate": false
 }
